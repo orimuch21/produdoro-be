@@ -16,17 +16,15 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 @AllArgsConstructor(access = AccessLevel.PRIVATE)
 @Getter
-@Document(collection = "Usuario")
+@Document(collection = "Area")
 
 public class Area {
 
 	@Id
-	private UUID idProjeto;
+	private UUID idArea;
 	private String email;
 	private String descricao;
 	@Indexed
 	private UUID idUsuario;
-	@Indexed
-	private UUID idArea;
 
 }
